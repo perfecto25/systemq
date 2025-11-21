@@ -1,0 +1,9 @@
+name: systemq
+version: 0.1.0
+
+authors:
+  - perfecto25 <mreider@protonmail.com>
+
+crystal: '>= 1.16.1'
+
+license: MIT
